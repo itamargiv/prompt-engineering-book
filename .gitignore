@@ -1,0 +1,40 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE/editor folders
+.vscode/
+
+# Testing / tooling
+.pytest_cache/
+coverage.xml
+
+# Logs
+*.log
+
+# Data and models
+data/
+models/
+
+# System files
+.DS_Store
+
+# Environment variables
+.env
+
